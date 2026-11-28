@@ -10,11 +10,6 @@ I'm an Information Technology graduate interested in software development, machi
 - Database: PostgreSQL, MySQL, Supabase
 - Tools: Git, GitHub, Unity
 
-### 🚀 Featured Projects
-- SecMind – Cybersecurity Learning System
-- TuneTrack – Spotify Analytics Platform
-- Machine Learning Research
-
 ### 📫 Connect With Me
 - GitHub: https://github.com/AhmdSidiq
-- LinkedIn: Your LinkedIn URL
+- LinkedIn: https://linkedin.com/in/ahmad-sidiq 
