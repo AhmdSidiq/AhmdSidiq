@@ -10,5 +10,4 @@ I'm an Information Technology graduate interested in software development, machi
 - Database: PostgreSQL, MySQL, Supabase
 
 ### 📫 Connect With Me
-- GitHub: https://github.com/AhmdSidiq
 - LinkedIn: https://linkedin.com/in/ahmad-sidiq 
