@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ahmad Sidiq 👋
 
-<!--
-**AhmdSidiq/AhmdSidiq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Full-Stack Developer | Research Enthusiast
 
-Here are some ideas to get you started:
+I'm an Information Technology graduate interested in software development, machine learning, and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+- Languages: Python, PHP, JavaScript, TypeScript, C#
+- Frameworks: Laravel, Next.js, React
+- Database: PostgreSQL, MySQL, Supabase
+- Tools: Git, GitHub, Unity
+
+### 🚀 Featured Projects
+- SecMind – Cybersecurity Learning System
+- TuneTrack – Spotify Analytics Platform
+- Machine Learning Research
+
+### 📫 Connect With Me
+- GitHub: https://github.com/AhmdSidiq
+- LinkedIn: Your LinkedIn URL
