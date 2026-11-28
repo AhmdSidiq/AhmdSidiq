@@ -6,8 +6,8 @@ I'm an Information Technology graduate interested in software development, machi
 
 ### 💻 Tech Stack
 - Languages: Python, PHP, JavaScript, TypeScript, C#
-- Frameworks: Laravel, ASP.NET MVC, Next.js, React, 
-- Database: PostgreSQL, MySQL, Supabase
+- Frameworks: Laravel, ASP.NET MVC, Next.js, React
+- Database: PostgreSQL, MySQL, Microsoft SQL Server
 
 ### 📫 Connect With Me
 - LinkedIn: https://linkedin.com/in/ahmad-sidiq 
