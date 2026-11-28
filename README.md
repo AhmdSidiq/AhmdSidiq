@@ -1,6 +1,6 @@
 # Hi, I'm Ahmad Sidiq 👋
 
-### Software Engineer | Full-Stack Developer | Research Enthusiast
+### Software Engineer | Full-Stack Developer
 
 I'm an Information Technology graduate interested in software development, machine learning, and artificial intelligence.
 
