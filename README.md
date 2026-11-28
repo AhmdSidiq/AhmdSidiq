@@ -1,4 +1,4 @@
-# Hi, I'm Ahmad Sidiq 👋
+# Hi, I'm Ahmad A. Sidiq 👋
 
 ### Software Engineer | Full-Stack Developer
 
